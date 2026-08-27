@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto — NOVA</title>
+<meta name="description" content="Contactate con NOVA: formulario, email, teléfono y redes sociales.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Work+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="logo">NOVA<span class="logo-dot">.</span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" class="nav-link">Inicio</a>
+      <a href="tienda.html" class="nav-link">Tienda</a>
+      <a href="nosotros.html" class="nav-link">Nosotros</a>
+      <a href="contacto.html" class="nav-link is-active">Contacto</a>
+    </nav>
+    <div class="header-actions">
+      <a href="carrito.html" class="cart-btn" aria-label="Ver carrito">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>REMERAS</span><span>·</span><span>BUZOS</span><span>·</span><span>CARGOS</span><span>·</span><span>HOODIES</span><span>·</span><span>ACCESORIOS</span><span>·</span>
+    <span>REMERAS</span><span>·</span><span>BUZOS</span><span>·</span><span>CARGOS</span><span>·</span><span>HOODIES</span><span>·</span><span>ACCESORIOS</span><span>·</span>
+  </div>
+</div>
+
+<main>
+  <div class="page-hero">
+    <span class="eyebrow">Hablemos</span>
+    <h1 class="section-title">Contacto</h1>
+    <p class="page-hero-sub">¿Dudas sobre un pedido, un talle o una alianza? Escribinos y te respondemos a la brevedad.</p>
+  </div>
+
+  <div class="contact-layout">
+    <div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-field">
+          <label for="contactName">Nombre</label>
+          <input type="text" id="contactName" name="name" placeholder="Tu nombre" required>
+        </div>
+        <div class="form-field">
+          <label for="contactEmail">Email</label>
+          <input type="email" id="contactEmail" name="email" placeholder="tu@email.com" required>
+        </div>
+        <div class="form-field">
+          <label for="contactMessage">Mensaje</label>
+          <textarea id="contactMessage" name="message" placeholder="Contanos en qué te podemos ayudar" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+      </form>
+
+      <div class="contact-confirmation" id="contactConfirmation">
+        <span class="tag tag-blue">Mensaje enviado</span>
+        <h3>¡Gracias por escribirnos!</h3>
+        <p>Recibimos tu mensaje. Como esto es una tienda demostrativa, no llega a una bandeja real — pero así se vería la confirmación.</p>
+      </div>
+    </div>
+
+    <div class="contact-side">
+      <div class="contact-info-block">
+        <h3>Email</h3>
+        <a href="mailto:santifarias011@gmail.com">santifarias011@gmail.com</a>
+      </div>
+      <div class="contact-info-block">
+        <h3>Teléfono</h3>
+        <a href="tel:+543564622417">+543564622417</a>
+      </div>
+      <div class="contact-info-block">
+        <h3>Showroom</h3>
+        <p>Av. Colón 1234, Córdoba, Argentina</p>
+        <p>Lun a vie, 10 a 18 hs</p>
+      </div>
+      <div class="contact-info-block">
+        <h3>Redes</h3>
+        <div class="contact-social">
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
+          <a href="#">X / Twitter</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo logo-footer">NOVA<span class="logo-dot">.</span></a>
+      <p>Indumentaria urbana minimalista.<br>Hecha para la calle, pensada para vos.</p>
+    </div>
+    <div class="footer-col">
+      <h3>Navegación</h3>
+      <a href="index.html">Inicio</a>
+      <a href="tienda.html">Tienda</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+    <div class="footer-col">
+      <h3>Categorías</h3>
+      <a href="tienda.html?cat=remeras">Remeras</a>
+      <a href="tienda.html?cat=buzos">Buzos</a>
+      <a href="tienda.html?cat=pantalones">Pantalones</a>
+      <a href="tienda.html?cat=accesorios">Accesorios</a>
+    </div>
+    <div class="footer-col">
+      <h3>Contacto</h3>
+      <a href="mailto:santifarias011@gmail.com">santifarias011@gmail.com</a>
+      <a href="tel:+543564622417">+543564622417</a>
+      <span class="footer-static">Córdoba, Argentina</span>
+    </div>
+    <div class="footer-col">
+      <h3>Seguinos</h3>
+      <a href="#">Instagram</a>
+      <a href="#">TikTok</a>
+      <a href="#">X / Twitter</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 NOVA. Proyecto escolar — tienda demostrativa, sin ventas reales.</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
